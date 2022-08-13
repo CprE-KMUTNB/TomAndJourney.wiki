@@ -7,7 +7,7 @@ Welcome to the TomAndJourney wiki!
 ## 2. Cloud for App Deployment (Cloud Server)  
 ### Hostatom  
 ## 3. Development Framework  
-### (ของนน)  
+### MongoDB
 ## 4. Software Tools and Library  
 ### 4.1 Front-end  
 Javascript  
