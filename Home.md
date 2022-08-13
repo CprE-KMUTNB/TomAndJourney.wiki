@@ -10,9 +10,8 @@ Welcome to the TomAndJourney wiki!
 ### MERN Stack
 MongoDB  
 Express.js  
-React.js 
+React.js   
 Node.js 
-
 ## 4. Software Tools and Library  
 ### 4.1 Front-end  
 Javascript  
