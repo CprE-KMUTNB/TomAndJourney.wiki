@@ -7,8 +7,14 @@ Welcome to the TomAndJourney wiki!
 ## 2. Cloud for App Deployment (Cloud Server)  
 ### Hostatom  
 ## 3. Development Framework  
-### MERN Stack [MangoDB Express.js React.js Nodejs] 
-a
+### MERN Stack
+MongoDB
+Express.js
+React.js
+Node.js
+###Map api
+Mapbox
+Openstreetmap
 ## 4. Software Tools and Library  
 ### 4.1 Front-end  
 Javascript  
