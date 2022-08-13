@@ -8,13 +8,11 @@ Welcome to the TomAndJourney wiki!
 ### Hostatom  
 ## 3. Development Framework  
 ### MERN Stack
-MongoDB
-Express.js
-React.js
-Node.js
-###Map api
-Mapbox
-Openstreetmap
+MongoDB  
+Express.js  
+React.js 
+Node.js 
+
 ## 4. Software Tools and Library  
 ### 4.1 Front-end  
 Javascript  
